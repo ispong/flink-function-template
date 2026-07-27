@@ -8,6 +8,8 @@
 
 ### 构建命令
 
+当前分支适配至轻云的 Java 17 与 Flink 1.20.4 运行环境。
+
 ```bash
 git clone https://github.com/isxcode/flink-function-template
 cd flink-function-template
